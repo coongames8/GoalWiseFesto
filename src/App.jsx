@@ -105,7 +105,7 @@ function App() {
             <Route path="subscribe" element={<ProtectedRoute>
               {
                 /*currency === "KES" ? <Pay /> : */<KoraPayments />
-              }
+              } 
             </ProtectedRoute>} />
             <Route path="pricing" element={<Pricing />} />
             <Route path="about" element={<About />} />
