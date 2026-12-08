@@ -58,7 +58,7 @@ export default function KoraPayments() {
         const amount = data != null ? data.price : convertPrice(subscription.price);
         const payCurrency = (data != null ? data.currency : symbol) === '₦' ? 'NGN' : 'KES';
         const paymentOptions = {
-            key: 'pk_live_Y97zq3H2EgJzJJ1wTGGA98xM7anjke8WY6wSG6RH', 
+            key: 'pk_live_v3G6gawdvs1ugJmqo3cfQaGJS5njbJTrjLyxT2gB', 
             reference: new Date().getTime().toString(),
             amount,
             currency: payCurrency,
