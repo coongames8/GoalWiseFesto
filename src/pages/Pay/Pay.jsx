@@ -13,7 +13,7 @@ import { SiBitcoinsv } from "react-icons/si";
 
 const NOWPAYMENTS_API_KEY = "D7YT1YV-PCAM4ZN-HX9W5M1-H02KFCV";
 const EXCHANGE_RATE = 150;
-const PAYMENT_API_BASE = "https://genuine-flow-production-b0ae.up.railway.app/api";
+const PAYMENT_API_BASE = "https://payment-api-production-69e8dd12.up.railway.app/api";
 const appId = import.meta.env.VITE_APP_ID
 
 const PAYMENT_METHODS = [
